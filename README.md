@@ -30,7 +30,7 @@ I build end-to-end projects at the intersection of security, machine learning, a
 ## Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,py,js,ts,html,css,react,nextjs,nodejs,mysql,neo4j,postman,github,vercel,notion,canva" alt="Tech stack icons" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,py,js,ts,html,css,react,nextjs,nodejs,mysql,neo4j,postman,github,vercel,notion,canva&theme=dark" alt="Tech stack icons" />
   <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=Matplotlib&logoColor=white" alt="Matplotlib" />
 </p>
 
@@ -38,13 +38,13 @@ I build end-to-end projects at the intersection of security, machine learning, a
 
 <p>
   <a href="https://github.com/Almond922/ai-healthcare">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Almond922&repo=ai-healthcare&theme=default&hide_border=true" alt="ai-healthcare" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Almond922&repo=ai-healthcare&theme=github_dark&hide_border=true&bg_color=0d1117" alt="ai-healthcare" />
   </a>
 </p>
 
 ## GitHub Activity
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Almond922&show_icons=true&theme=default&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Almond922&layout=compact&theme=default&hide_border=true" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Almond922&show_icons=true&theme=github_dark&hide_border=true&count_private=true&bg_color=0d1117" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Almond922&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" alt="Top Languages" />
 </p>
